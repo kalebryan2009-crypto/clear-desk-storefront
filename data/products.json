@@ -3,10 +3,20 @@
     "name": "Clear Desk Co.",
     "disclosure": "This store earns a small commission when you buy through our links. You pay the same price.",
     "currency": "USD",
-    "url": "https://clear-desk.example.com",
-    "channels": ["Instagram", "Pinterest", "Email"]
+    "url": "https://kalebryan2009-crypto.github.io/clear-desk-storefront",
+    "channels": [
+      "Instagram",
+      "Pinterest",
+      "Email"
+    ]
   },
-  "categories": ["All", "Desk", "Lighting", "Cable care", "Power"],
+  "categories": [
+    "All",
+    "Desk",
+    "Lighting",
+    "Cable care",
+    "Power"
+  ],
   "products": [
     {
       "id": "stand",
@@ -17,7 +27,11 @@
       "retailer": "Amazon",
       "image": "assets/img/stand.jpg",
       "blurb": "Lifts the screen to eye level so the neck does not bend all day. Folds flat for travel.",
-      "tags": ["ergonomic", "travel", "aluminium"],
+      "tags": [
+        "ergonomic",
+        "travel",
+        "aluminium"
+      ],
       "specs": {
         "Material": "Anodised aluminium",
         "Fits": "11 to 17 inch laptops",
@@ -35,7 +49,11 @@
       "retailer": "Etsy",
       "image": "assets/img/mat.jpg",
       "blurb": "A soft layer under the keyboard and mouse. Cuts the noise and hides small marks.",
-      "tags": ["quiet", "wool felt", "80 x 40 cm"],
+      "tags": [
+        "quiet",
+        "wool felt",
+        "80 x 40 cm"
+      ],
       "specs": {
         "Top": "Wool felt",
         "Base": "Vegetable-tanned leather",
@@ -53,7 +71,11 @@
       "retailer": "Amazon",
       "image": "assets/img/lightbar.jpg",
       "blurb": "Lights the desk, not the screen. No glare, no lamp arm on the desk.",
-      "tags": ["no glare", "USB powered", "dimmable"],
+      "tags": [
+        "no glare",
+        "USB powered",
+        "dimmable"
+      ],
       "specs": {
         "Power": "USB-C, 5 W",
         "Colour": "2700 K to 6500 K",
@@ -71,7 +93,11 @@
       "retailer": "AliExpress",
       "image": "assets/img/cables.jpg",
       "blurb": "Clips, ties and a small pouch. The cheapest way to make a desk look tidy.",
-      "tags": ["starter", "reusable", "under 20"],
+      "tags": [
+        "starter",
+        "reusable",
+        "under 20"
+      ],
       "specs": {
         "Contains": "6 clips, 10 ties, 1 pouch",
         "Adhesive": "3M, no residue",
@@ -88,7 +114,11 @@
       "retailer": "Amazon",
       "image": "assets/img/keyboard.jpg",
       "blurb": "Small body, arrow keys, hot-swap sockets. Change the switches later without a soldering iron.",
-      "tags": ["hot-swap", "wireless", "quiet switches"],
+      "tags": [
+        "hot-swap",
+        "wireless",
+        "quiet switches"
+      ],
       "specs": {
         "Layout": "75%, US ANSI",
         "Connection": "Bluetooth, 2.4 GHz, USB-C",
@@ -106,7 +136,11 @@
       "retailer": "Etsy",
       "image": "assets/img/charger.jpg",
       "blurb": "One cable in, phone down, charge starts. A cover in wool felt keeps it quiet on the desk.",
-      "tags": ["15 W", "USB-C", "hand made"],
+      "tags": [
+        "15 W",
+        "USB-C",
+        "hand made"
+      ],
       "specs": {
         "Output": "15 W Qi2",
         "Case": "Wool felt over ABS",
