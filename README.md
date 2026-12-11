@@ -36,12 +36,15 @@ Then open <http://localhost:3005>.
 
 ## Before you publish
 
-Program approvals look for trust pages. Change these placeholders first:
+Program approvals look for trust pages. The name and email are filled in:
+Richard Grant, kalebryan2009@gmail.com, on `about.html`, `contact.html` and
+`privacy.html`.
 
-- `[your name]` on `about.html` and `contact.html`.
-- `your-address@example.com` on `contact.html` and `privacy.html`. Use an address
-  on your own domain, not a free inbox.
+Still to check:
+
 - The partner list on `privacy.html`, if you join other programs.
+- An address on your own domain reads better to some networks than a free inbox.
+  Change the email on those three pages if you get one.
 - The date at the top of `privacy.html`, after each change.
 - `store.url` in `data/products.json`. Then run `node build.js`.
 
