@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clear Desk Co. — a calmer workspace</title>
+  <meta name="description" content="A small shop of desk gear we use. Every item links to the shop that sells it." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#catalogue">Skip to products</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Clear Desk Co.</span>
+      </a>
+
+      <div class="head-tools">
+        <label class="search">
+          <span class="sr-only">Search products</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 2a7 7 0 105.3 11.7l3.5 3.5 1.4-1.4-3.5-3.5A7 7 0 009 2zm0 2a5 5 0 110 10 5 5 0 010-10z"/></svg>
+          <input id="search" type="search" placeholder="Search the desk" autocomplete="off" />
+        </label>
+        <button id="saved-toggle" class="saved-btn" type="button" aria-pressed="false">
+          <span id="saved-label">Saved</span> <span id="saved-count" class="pill">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">No stock. No warehouse.</p>
+      <h1>A calmer desk,<br />picked one piece at a time.</h1>
+      <p class="lede">
+        Six items we picked for a small desk. We do not keep them in a box — each
+        one goes straight from the shop that makes it to you.
+      </p>
+      <div class="hero-notes">
+        <span>Free to browse</span>
+        <span>Shipped by the maker</span>
+        <span>Paid links, marked clearly</span>
+      </div>
+    </section>
+
+    <section id="catalogue" class="wrap">
+      <div class="disclosure-bar">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1a9 9 0 100 18 9 9 0 000-18zm1 14H9V8.5h2zm0-8.5H9V4.5h2z"/></svg>
+        <p>
+          <strong>Paid links.</strong> This store earns a small commission when you buy
+          through our links. You pay the same price. Read the
+          <a href="privacy.html">privacy and cookie note</a>.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <label class="sort">
+          <span class="sr-only">Sort products</span>
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+      <div id="grid" class="grid"></div>
+
+      <div id="empty" class="empty" hidden>
+        <h2>Nothing here yet</h2>
+        <p>Clear the search or pick another category.</p>
+        <button id="reset" class="btn btn-ghost" type="button">Show all products</button>
+      </div>
+    </section>
+
+    <section class="how wrap">
+      <h2>How this shop works</h2>
+      <ol class="steps">
+        <li>
+          <h3>You pick an item</h3>
+          <p>Each card shows the price band and the shop that sells it.</p>
+        </li>
+        <li>
+          <h3>You buy from that shop</h3>
+          <p>Payment, shipping and returns all run through the maker. Not through us.</p>
+        </li>
+        <li>
+          <h3>We earn a small share</h3>
+          <p>That share is our only income. It does not change your price.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div>
+        <p class="disclosure" id="disclosure"></p>
+        <p class="foot-note">© <span id="year"></span> Clear Desk Co. — a demo storefront with sample catalogue data.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Site">
+        <a href="index.html" aria-current="page">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy and cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/shared.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

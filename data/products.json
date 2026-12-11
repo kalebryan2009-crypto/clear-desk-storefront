@@ -1,0 +1,119 @@
+{
+  "store": {
+    "name": "Clear Desk Co.",
+    "disclosure": "This store earns a small commission when you buy through our links. You pay the same price.",
+    "currency": "USD",
+    "url": "https://clear-desk.example.com",
+    "channels": ["Instagram", "Pinterest", "Email"]
+  },
+  "categories": ["All", "Desk", "Lighting", "Cable care", "Power"],
+  "products": [
+    {
+      "id": "stand",
+      "name": "Aluminium Laptop Stand",
+      "category": "Desk",
+      "price": 32,
+      "checked": "2026-12-10",
+      "retailer": "Amazon",
+      "image": "assets/img/stand.jpg",
+      "blurb": "Lifts the screen to eye level so the neck does not bend all day. Folds flat for travel.",
+      "tags": ["ergonomic", "travel", "aluminium"],
+      "specs": {
+        "Material": "Anodised aluminium",
+        "Fits": "11 to 17 inch laptops",
+        "Weight": "0.7 kg",
+        "Holds": "Up to 10 kg"
+      },
+      "link": "https://www.amazon.com/s?k=aluminium+laptop+stand+adjustable&tag=replace-with-your-tag-20"
+    },
+    {
+      "id": "mat",
+      "name": "Felt and Leather Desk Mat",
+      "category": "Desk",
+      "price": 45,
+      "checked": "2026-12-10",
+      "retailer": "Etsy",
+      "image": "assets/img/mat.jpg",
+      "blurb": "A soft layer under the keyboard and mouse. Cuts the noise and hides small marks.",
+      "tags": ["quiet", "wool felt", "80 x 40 cm"],
+      "specs": {
+        "Top": "Wool felt",
+        "Base": "Vegetable-tanned leather",
+        "Size": "80 x 40 cm",
+        "Care": "Wipe with a damp cloth"
+      },
+      "link": "https://www.etsy.com/search?q=felt%20leather%20desk%20mat"
+    },
+    {
+      "id": "lightbar",
+      "name": "Monitor Light Bar",
+      "category": "Lighting",
+      "price": 59,
+      "checked": "2026-12-10",
+      "retailer": "Amazon",
+      "image": "assets/img/lightbar.jpg",
+      "blurb": "Lights the desk, not the screen. No glare, no lamp arm on the desk.",
+      "tags": ["no glare", "USB powered", "dimmable"],
+      "specs": {
+        "Power": "USB-C, 5 W",
+        "Colour": "2700 K to 6500 K",
+        "Clamp": "Fits screens 8 to 30 mm",
+        "Controls": "Touch dimmer"
+      },
+      "link": "https://www.amazon.com/s?k=monitor+light+bar+screen+bar&tag=replace-with-your-tag-20"
+    },
+    {
+      "id": "cables",
+      "name": "Cable Care Kit",
+      "category": "Cable care",
+      "price": 19,
+      "checked": "2026-12-10",
+      "retailer": "AliExpress",
+      "image": "assets/img/cables.jpg",
+      "blurb": "Clips, ties and a small pouch. The cheapest way to make a desk look tidy.",
+      "tags": ["starter", "reusable", "under 20"],
+      "specs": {
+        "Contains": "6 clips, 10 ties, 1 pouch",
+        "Adhesive": "3M, no residue",
+        "Colours": "Grey, black, sand"
+      },
+      "link": "https://www.aliexpress.com/w/wholesale-cable-organizer-kit.html"
+    },
+    {
+      "id": "keyboard",
+      "name": "75% Mechanical Keyboard",
+      "category": "Desk",
+      "price": 119,
+      "checked": "2026-12-10",
+      "retailer": "Amazon",
+      "image": "assets/img/keyboard.jpg",
+      "blurb": "Small body, arrow keys, hot-swap sockets. Change the switches later without a soldering iron.",
+      "tags": ["hot-swap", "wireless", "quiet switches"],
+      "specs": {
+        "Layout": "75%, US ANSI",
+        "Connection": "Bluetooth, 2.4 GHz, USB-C",
+        "Battery": "4000 mAh",
+        "Switches": "Hot-swap, 3 or 5 pin"
+      },
+      "link": "https://www.amazon.com/s?k=75+percent+hot+swap+mechanical+keyboard&tag=replace-with-your-tag-20"
+    },
+    {
+      "id": "charger",
+      "name": "Fabric Wireless Charging Pad",
+      "category": "Power",
+      "price": 39,
+      "checked": "2026-12-10",
+      "retailer": "Etsy",
+      "image": "assets/img/charger.jpg",
+      "blurb": "One cable in, phone down, charge starts. A cover in wool felt keeps it quiet on the desk.",
+      "tags": ["15 W", "USB-C", "hand made"],
+      "specs": {
+        "Output": "15 W Qi2",
+        "Case": "Wool felt over ABS",
+        "Cable": "1.5 m braided USB-C",
+        "Size": "100 mm round"
+      },
+      "link": "https://www.etsy.com/search?q=wireless%20charging%20pad%20felt"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Copy of the site, rebuilt with node build.js
+clear-desk-storefront.zip
+
+# Plumbing for the download link, not part of the shop
+download-public/
+download-worker.js
+download-manifest.json
+
+node_modules/
+.DS_Store
